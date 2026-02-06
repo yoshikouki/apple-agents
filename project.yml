@@ -12,6 +12,9 @@ settings:
 
 packages: {}
 
+fileGroups:
+  - Sources
+
 schemes:
   apple-agents:
     build:
@@ -32,6 +35,10 @@ targets:
       - ContentView.swift
       - apple_agentsApp.swift
       - Assets.xcassets
+      - Sources
+    dependencies:
+      - framework: FoundationModels.framework
+        embed: false
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.yoshikouki.apple-agents

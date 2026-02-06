@@ -1,17 +1,12 @@
-//
-//  apple_agentsApp.swift
-//  apple-agents
-//
-//  Created by yoshikouki on 2026/02/05.
-//
-
 import SwiftUI
 
 @main
 struct apple_agentsApp: App {
+    @State private var viewModel = MultiAgentChatViewModel()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(viewModel: viewModel)
         }
     }
 }
